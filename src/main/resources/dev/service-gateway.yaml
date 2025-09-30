@@ -106,14 +106,4 @@ monitoring:
         descriptions: true
         step: 60s
 
-# 安全配置
-# security:
-#   # 白名单配置
-#   whitelist:
-#     enabled: ${WHITELIST_ENABLED:false}
-#     ips: ${WHITELIST_IPS:""}
 
-#   # 黑名单配置
-#   blacklist:
-#     enabled: ${BLACKLIST_ENABLED:false}
-#     ips: ${BLACKLIST_IPS:""}

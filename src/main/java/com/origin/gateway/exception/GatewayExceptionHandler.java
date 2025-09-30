@@ -2,9 +2,9 @@ package com.origin.gateway.exception;
 
 
 import com.alibaba.fastjson2.JSON;
-import com.origin.banyu.common.dto.ResultData;
-import com.origin.banyu.common.entity.ErrorCode;
-import com.origin.banyu.common.exception.BusinessException;
+import com.scccy.service.common.dto.ResultData;
+import com.scccy.service.common.entity.ErrorCode;
+import com.scccy.service.common.exception.BusinessException;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.boot.web.reactive.error.ErrorWebExceptionHandler;
 import org.springframework.cloud.gateway.support.NotFoundException;

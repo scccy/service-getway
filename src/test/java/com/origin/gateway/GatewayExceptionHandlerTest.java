@@ -1,8 +1,8 @@
 package com.origin.gateway;
 
 
-import com.origin.banyu.common.entity.ErrorCode;
-import com.origin.banyu.common.exception.BusinessException;
+import com.scccy.service.common.entity.ErrorCode;
+import com.scccy.service.common.exception.BusinessException;
 import com.origin.gateway.exception.GatewayExceptionHandler;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
