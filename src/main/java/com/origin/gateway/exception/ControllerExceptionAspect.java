@@ -1,7 +1,7 @@
 package com.origin.gateway.exception;
 
-import com.scccy.service.common.entity.ErrorCode;
-import com.scccy.service.common.exception.BusinessException;
+import com.scccy.common.modules.entity.ErrorCode;
+import com.scccy.common.modules.exception.BusinessException;
 import lombok.extern.slf4j.Slf4j;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
